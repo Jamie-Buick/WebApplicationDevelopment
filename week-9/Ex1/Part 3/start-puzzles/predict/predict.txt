@@ -1,0 +1,6 @@
+1. Alpha will be the biggest. Gamma will be the smallest. They are not level 2 headings anymore.
+2. Box B has centred text - text-centre. No container centres the div not the text within a child element.
+3. Above B - 16px, above C - 48px;.. Box c is tallest by 32.
+4. 
+5.
+6.
