@@ -1,0 +1,28 @@
+# Dependencies & build
+node_modules/
+dist/
+build/
+.next/
+coverage/
+*.tsbuildinfo
+
+# Secrets & local config
+.env
+.env.*
+!.env.example
+
+# Logs & runtime
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+pids/
+*.pid
+
+# OS & editor artifacts (cross-PC)
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
